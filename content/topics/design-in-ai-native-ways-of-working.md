@@ -1,13 +1,14 @@
 ---
-title: "Design in AI-native ways of working"
+title: "When building outpaces design"
+former_title: "Design in AI-native ways of working"
 tag: Design
-status: idea
+status: scheduled
 proposed_by: Samantha Dempsey
 proposed_on: 2026-11-04
 authors: "Jamie Jabbour, Samantha Dempsey"
-publish_date:
-target_date: 2027-01-06
-sequencing_note: "Samantha Dempsey, 2026-11-13: next after Operational discipline. Covers the team's new semi-automated design process. Lukas may join as an author. 2026-11-30: target moved from 2026-12-23 to 2027-01-06 because Operational discipline now takes 2026-12-23."
+publish_date: 2027-01-06
+blurb: "What changes for designers when agents build faster than designs can be checked."
+sequencing_note: "Samantha Dempsey, 2026-11-13: next after Operational discipline. Covers the team's new semi-automated design process. Lukas may join as an author. 2026-11-30: target moved from 2026-12-23 to 2027-01-06 because Operational discipline now takes 2026-12-23. Jenna Winkler, 2026-11-30: scheduled for 2027-01-06 and retitled."
 timing_note: "Samantha Dempsey, 2026-11-04: write in a month or so (early December 2026), after the team has experimented with ways of working. Based on Jamie Jabbour's design pipeline proposal."
 ---
 

@@ -13,9 +13,7 @@ Dates the team is aiming for. A `target_date` is **not** a commitment and does
 not put a post on the public site — the topic still needs a `publish_date` to
 become `scheduled`.
 
-| Target | Topic | Status | Blocking |
-|---|---|---|---|
-| `2027-01-06` | [Design in AI-native ways of working](content/topics/design-in-ai-native-ways-of-working.md) | idea | needs a `publish_date` |
+_None._
 
 ## Scheduled
 
@@ -23,6 +21,7 @@ become `scheduled`.
 |---|---|---|---|
 | `2026-12-09` | [Agent isolation](content/topics/agent-isolation.md) | Jan Pokorny | scheduled |
 | `2026-12-23` | [Operational discipline doesn't run on willpower](content/topics/operational-discipline-doesnt-run-on-willpower.md) | Petr Bulanek | scheduled |
+| `2027-01-06` | [When building outpaces design](content/topics/design-in-ai-native-ways-of-working.md) | Jamie Jabbour, Samantha Dempsey | scheduled |
 
 ## Published
 
