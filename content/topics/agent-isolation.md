@@ -6,6 +6,7 @@ proposed_by: Samantha Dempsey
 proposed_on: 2026-11-13
 authors: "Jan Pokorny"
 publish_date:
+draft_note: "2026-11-23: Matous Havlena reports Jan has written a draft; Matous has given feedback. Draft not yet shared in the channel."
 related_note: "Overlaps 'Secure AI agents in enterprise' (also Jan Pokorny). Rosso is doing relevant agent-runtime work and could co-write (see 2026-10-16 committee notes)."
 ---
 
