@@ -19,7 +19,6 @@ _None._
 
 | Date | Topic | Authors | Status |
 |---|---|---|---|
-| `2026-12-09` | [Agent isolation](content/topics/agent-isolation.md) | Jan Pokorny | scheduled |
 | `2026-12-23` | [Operational discipline doesn't run on willpower](content/topics/operational-discipline-doesnt-run-on-willpower.md) | Petr Bulanek | scheduled |
 | `2027-01-06` | [When building outpaces design](content/topics/design-in-ai-native-ways-of-working.md) | Jamie Jabbour, Samantha Dempsey | scheduled |
 
@@ -27,6 +26,7 @@ _None._
 
 | Date | Topic | Authors | Status |
 |---|---|---|---|
+| `2026-12-09` | [AI Agent Isolation: A New Old Problem](content/topics/agent-isolation.md) | Jan Pokorny | published |
 | `2026-11-11` | [The Seven Pillars of Sovereign Enterprise AI](content/topics/sovereign-ai.md) | Matous Havlena, Jenna Winkler | published |
 | `2026-10-27` | [Inside the software factory: when humans stop reviewing code](content/topics/inside-the-software-factory.md) | Radek Jezek, Samantha Dempsey | published |
 | `2026-10-14` | [Autonomous agents are changing how we conduct science](content/topics/autonomous-agents-are-changing-how-we-conduct-science.md) | Tomas Weiss, Samantha Dempsey | published |
