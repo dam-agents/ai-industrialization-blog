@@ -1,5 +1,5 @@
 ---
-lede: "In this article, we'll go over the wide array of options for agent sandboxing and guardrails, and explain which approaches we picked for DAM and why."
+lede: "The options for sandboxing AI agents, from restriction frameworks to microVMs, and which approaches the DAM team picked and why."
 sections: Attack Surface | Building a Good Box | Building DAM | How Others Do It | Conclusion
 read_time: 12 min read
 ---
