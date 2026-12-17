@@ -20,7 +20,7 @@ _None._
 | Date | Topic | Authors | Status |
 |---|---|---|---|
 | `2026-12-23` | [Operational discipline doesn't run on willpower](content/topics/operational-discipline-doesnt-run-on-willpower.md) | Petr Bulanek | scheduled |
-| `2027-01-06` | [When building outpaces design](content/topics/design-in-ai-native-ways-of-working.md) | Jamie Jabbour, Samantha Dempsey | scheduled |
+| `2027-02-03` | [When building outpaces design](content/topics/design-in-ai-native-ways-of-working.md) | Jamie Jabbour, Samantha Dempsey | scheduled |
 
 ## Published
 
